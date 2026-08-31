@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    background-color: black;
+    display: flex;
+
+
+}
+.menu ul{
+    display: flex;
+    width: 1320px;
+    text-decoration: none;
+    gap: 30px;
+    background-color: black;
+    color: white;
+    list-style: none;
+
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+.logo{
+    margin-right: 50px;
+    list-style: none;
+}
+
+#banner{
+    background-image: url(../images/banner\ 1.png);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+    height: 1080px;
+
+}
+.banner {
+    color: white;
+}
+.banner-text{
+    color: white;
+    
+    li{
+        margin-bottom: 15px;
+    }
+}
+
+
